@@ -1,9 +1,9 @@
 cask "stratactl" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.0.0-rc.7"
-  sha256 arm:   "dc363b2791411781f68fbab65714ebff3744c3e6f071c4a416fa8bb8538d2b1c",
-         intel: "a3515cba30070c06e36a71becca136bbf49b2d6b5b61f86ee87f172ebfe3bd5f"
+  version "1.0.0-rc.8"
+  sha256 arm:   "68ad3fb4a6ce1e00e02d8e75b8962b55d61d79e4a168487019dae0fb80509b27",
+         intel: "c7fa1865820fca96fadd786306b73dd432b3234fcac19dfbcf0eb6200a7b4e49"
 
   url "https://dl.strataplane.com/strataplane/#{version}/stratactl-#{version}-darwin-#{arch}.tar.gz"
   name "stratactl"
