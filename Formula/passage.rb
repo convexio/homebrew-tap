@@ -9,22 +9,22 @@ class Passage < Formula
   on_macos do
     on_arm do
       url "https://github.com/convexio/passage/releases/download/cli-v0.1.0/passage-0.1.0-aarch64-apple-darwin.tar.xz"
-      sha256 "c875c1bce02be8c292b3d5358414a470fac88d0e7f7ca96838b87b55934a11d4"
+      sha256 "4907a45811fc23f2b486513f188dccdf55b70b2ff79f5450eaeaadf8ea323cc7"
     end
     on_intel do
       url "https://github.com/convexio/passage/releases/download/cli-v0.1.0/passage-0.1.0-x86_64-apple-darwin.tar.xz"
-      sha256 "78ca3a1d823c3edd7673f8523c643cc1fe75c2f093b143ec919c285bab007843"
+      sha256 "490d99fa8988f57881ea9f2827248ce6a65e8cbca6ec7b360a76272f78082e87"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/convexio/passage/releases/download/cli-v0.1.0/passage-0.1.0-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "7769d6c3b38402d556ee37f4addabf5fbc7bbea5499d5b171470ffb3c8f7d3e4"
+      sha256 "b386968032c853bd840c754b7bcd2b1ca7b0fef0684b77dbcef9936f6f60fc09"
     end
     on_intel do
       url "https://github.com/convexio/passage/releases/download/cli-v0.1.0/passage-0.1.0-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "0143ecc4783865debc4eb477c03b01e219b4c8d3f03736913853b6afa00bb30d"
+      sha256 "fddaf47f5fbb977d08f2a1043fb4faff6163f3c1242881aa03c160c35ffbc921"
     end
   end
 
