@@ -1,27 +1,27 @@
 class Stratactl < Formula
   desc "CLI for the Strataplane telemetry agent control plane"
   homepage "https://strataplane.com"
-  version "1.5.1"
+  version "1.6.0"
 
   on_macos do
     on_arm do
-      url "https://dl.strataplane.com/strataplane/1.5.1/stratactl-1.5.1-darwin-arm64.tar.gz"
-      sha256 "70162eaa345274aee5de98e87e212ea6efc4bea93485d04212bf3be54883ab0c"
+      url "https://dl.strataplane.com/strataplane/1.6.0/stratactl-1.6.0-darwin-arm64.tar.gz"
+      sha256 "c2211f0f2b020eb92566c63930e5e074b0bef181925b330d0b76f62c6e172316"
     end
     on_intel do
-      url "https://dl.strataplane.com/strataplane/1.5.1/stratactl-1.5.1-darwin-amd64.tar.gz"
-      sha256 "21a003981a2196065e8cab4fe6edd6bb24dff8090d769a964b6922760bd2884c"
+      url "https://dl.strataplane.com/strataplane/1.6.0/stratactl-1.6.0-darwin-amd64.tar.gz"
+      sha256 "f7b1dbe45abfa3ea6bf22a6fe74452b91e57895198f8376fc63b3c60ed7e5195"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.strataplane.com/strataplane/1.5.1/stratactl-1.5.1-linux-arm64.tar.gz"
-      sha256 "ad719ae7c6e021cba0eff9b7fb823f12ab1b6cf24d4c86af13cc3a93a45aff94"
+      url "https://dl.strataplane.com/strataplane/1.6.0/stratactl-1.6.0-linux-arm64.tar.gz"
+      sha256 "d269e33083245720007f6bf696d1d4ee6ed3775596a2c7d31e2ed41b383b319f"
     end
     on_intel do
-      url "https://dl.strataplane.com/strataplane/1.5.1/stratactl-1.5.1-linux-amd64.tar.gz"
-      sha256 "2af29f4492450feb3700604e80b3367eef3c765a8089d27c812c7bf37453e42d"
+      url "https://dl.strataplane.com/strataplane/1.6.0/stratactl-1.6.0-linux-amd64.tar.gz"
+      sha256 "57dfd31a1d9502ccff90189dccbeb541ac8bc5ab7f22b2a9d60b989e1f2b29f3"
     end
   end
 
