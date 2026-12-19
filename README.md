@@ -1,31 +1,17 @@
 # Convexio Homebrew Tap
 
-Official Homebrew tap for Convexio tools.
-
-## Install Passage CLI
+Official Homebrew tap for [Convexio](https://convexio.de) command-line tools.
 
 ```sh
-brew install convexio/tap/passage
+brew tap convexio/tap
 ```
 
-This installs the native Rust `passage` CLI (drop-in replacement for
-[FiloSottile/passage](https://github.com/FiloSottile/passage) with built-in age 1.3
-post-quantum & hardware-key support, `passage ask` one-time QR secret transfer, and
-`passage pair` two-way QR device pairing with Passage for iOS/macOS).
+## Available Tools
 
-## Install stratactl
+| Tool | macOS (Cask — no Xcode CLT required) | Linux / Formula | Project |
+| --- | --- | --- | --- |
+| `stratactl` | `brew install --cask convexio/tap/stratactl` | `brew install convexio/tap/stratactl` | [Strataplane](https://strataplane.com) telemetry control plane CLI |
+| `seponio` | `brew install --cask convexio/tap/seponio` *(from v0.4.1)* | `brew install convexio/tap/seponio` | [Seponio](https://www.seponio.com) fleet backup & data vault CLI |
+| `passage` | — | `brew install convexio/tap/passage` | [Passage](https://github.com/convexio/passage) age-backed password manager CLI |
 
-On macOS (recommended — prebuilt binary cask, no Xcode Command Line Tools required):
-
-```sh
-brew install --cask convexio/tap/stratactl
-```
-
-On Linux (or macOS with Xcode Command Line Tools installed):
-
-```sh
-brew install convexio/tap/stratactl
-```
-
-This installs the `stratactl` CLI for the [Strataplane](https://strataplane.com) telemetry
-agent control plane.
+Additional CLIs (`excubioctl`, `obsigio`, `seriesgate`, `dirlume`) publish automatically to this tap on their next tagged release.
