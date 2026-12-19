@@ -1,23 +1,27 @@
 class Seponio < Formula
   desc "OS-integrated backup, searchable data vault, and Cedar-guarded MCP CLI"
   homepage "https://www.seponio.com"
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
     on_arm do
-      url "https://dl.seponio.com/seponio/0.4.0/seponio-0.4.0-darwin-arm64.tar.gz"
-      sha256 "06c13be04f8a295a04b643b56958944ba251e44fb93aae7b479e22aebbd68fe9"
+      url "https://dl.seponio.com/seponio/0.4.1/seponio-0.4.1-darwin-arm64.tar.gz"
+      sha256 "d1cecd238370e3bc13b27a0d99af830ec38a9a6d087a5687e2838b6172fa135e"
+    end
+    on_intel do
+      url "https://dl.seponio.com/seponio/0.4.1/seponio-0.4.1-darwin-amd64.tar.gz"
+      sha256 "f8e2afc9f6931e7e2febc3afce0523c7b8d53cc4f35f189a897cddc1938ba716"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.seponio.com/seponio/0.4.0/seponio-0.4.0-linux-arm64.tar.gz"
-      sha256 "7d9e4f7f14933c239c0653ebbd9f5fe2c4dce92e9dc66113b7ab9b530b698eda"
+      url "https://dl.seponio.com/seponio/0.4.1/seponio-0.4.1-linux-arm64.tar.gz"
+      sha256 "58947584f5c8e6a29b8f5412e80a02014ae893478920668a224e2ae51b615b8d"
     end
     on_intel do
-      url "https://dl.seponio.com/seponio/0.4.0/seponio-0.4.0-linux-amd64.tar.gz"
-      sha256 "a321c847005c09360c629b9d545cbe773f848c0b3cf1aafa473e94d6f578ed05"
+      url "https://dl.seponio.com/seponio/0.4.1/seponio-0.4.1-linux-amd64.tar.gz"
+      sha256 "7130616be6ade6554abb20fdbdbd6ec30cae8f427c7fb2df2e6f1ceefee41cf7"
     end
   end
 
