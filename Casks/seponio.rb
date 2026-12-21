@@ -1,9 +1,9 @@
 cask "seponio" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.1"
-  sha256 arm:   "d1cecd238370e3bc13b27a0d99af830ec38a9a6d087a5687e2838b6172fa135e",
-         intel: "f8e2afc9f6931e7e2febc3afce0523c7b8d53cc4f35f189a897cddc1938ba716"
+  version "0.4.2"
+  sha256 arm:   "69501b4054cc6274213029d16e01f20b111632343d43b044fd2b0347473a80f5",
+         intel: "41d6798280d54e1280058f40e044d7288b9d344e0608a99fd63839d8838abc40"
 
   url "https://dl.seponio.com/seponio/#{version}/seponio-#{version}-darwin-#{arch}.tar.gz"
   name "seponio"
