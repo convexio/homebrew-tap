@@ -1,8 +1,8 @@
 cask "dirlume" do
   arch arm: "arm64"
 
-  version "0.1.0"
-  sha256 "5e7ef0675c67f7c26612a04b68f114c7b6d9f3ec8aecde8e418963fa55e3e526"
+  version "0.1.1"
+  sha256 "e9e3be945e2429192e62d9aa92e987ea77e74739bc884180e1a8e9c3e375096d"
 
   url "https://github.com/convexio/dirlume/releases/download/v#{version}/dirlume-#{version}-darwin-arm64.tar.gz"
   name "dirlume"
