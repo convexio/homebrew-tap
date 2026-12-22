@@ -1,9 +1,9 @@
 cask "obsigio" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.0"
-  sha256 arm:   "67a84095f007f68fc47da8d30e4930dcde06fd44ccdec20c0085c1222b81ea30",
-         intel: "5a55c37a01febccdca7e7628d58841fd6a11664cbc3139b1109b9936ca66c3a2"
+  version "0.2.1"
+  sha256 arm:   "4e460406e487b021207fd68da5c3dc082266a561f1a1f4a6f8af04a972979e45",
+         intel: "620d926c05b1f340583765dd2cdb0a4fed0e068a95635bb8a92ee2b02289bfb0"
 
   url "https://dl.obsigio.com/obsigio/#{version}/obsigio-#{version}-darwin-#{arch}.tar.gz"
   name "obsigio"
