@@ -1,27 +1,27 @@
 class Obsigio < Formula
   desc "CLI for the Obsigio zero-trust enterprise agentic control plane"
   homepage "https://www.obsigio.com"
-  version "0.2.3"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      url "https://dl.obsigio.com/obsigio/0.2.3/obsigio-0.2.3-darwin-arm64.tar.gz"
-      sha256 "03c55dc43e93f52fe15d378f51deded45965185e85966641ff0b01fc0ea3aa08"
+      url "https://dl.obsigio.com/obsigio/0.3.0/obsigio-0.3.0-darwin-arm64.tar.gz"
+      sha256 "7ec1fc0c6283899bf0d38ad8f8bfb56f5042131bc82d3d484d130d796bae196d"
     end
     on_intel do
-      url "https://dl.obsigio.com/obsigio/0.2.3/obsigio-0.2.3-darwin-amd64.tar.gz"
-      sha256 "9564f90130cef14358ca02c6a4ec11086e3ad11e61bf0752db397cd21e2b2c83"
+      url "https://dl.obsigio.com/obsigio/0.3.0/obsigio-0.3.0-darwin-amd64.tar.gz"
+      sha256 "4e1e87fcc8199f2e23c6d045161479729960c38e5d31fe03447c7bb4ec51fcba"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.obsigio.com/obsigio/0.2.3/obsigio-0.2.3-linux-arm64.tar.gz"
-      sha256 "f05ca550e29558e45159e10e0a7ce986ff867945e5f61cd8fc25e499dd5b3821"
+      url "https://dl.obsigio.com/obsigio/0.3.0/obsigio-0.3.0-linux-arm64.tar.gz"
+      sha256 "197bee7a124082f5c12ab1c5bd7a9081f3e3eb8f932bd4a646de82cde2090e4e"
     end
     on_intel do
-      url "https://dl.obsigio.com/obsigio/0.2.3/obsigio-0.2.3-linux-amd64.tar.gz"
-      sha256 "dcd9a86c0e0010ee88fe79fc1e078d7f127e0524202d6cb6bbf73d1dd252d494"
+      url "https://dl.obsigio.com/obsigio/0.3.0/obsigio-0.3.0-linux-amd64.tar.gz"
+      sha256 "6a888abbccfaec2f1e50ab32cab20f8211c0d3ce2d6b9af54cfb26684bb95a1e"
     end
   end
 
