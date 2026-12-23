@@ -2,11 +2,11 @@ cask "obsigio" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.3.0"
-  sha256 arm:          "7ec1fc0c6283899bf0d38ad8f8bfb56f5042131bc82d3d484d130d796bae196d",
-         intel:        "4e1e87fcc8199f2e23c6d045161479729960c38e5d31fe03447c7bb4ec51fcba",
-         arm64_linux:  "197bee7a124082f5c12ab1c5bd7a9081f3e3eb8f932bd4a646de82cde2090e4e",
-         x86_64_linux: "6a888abbccfaec2f1e50ab32cab20f8211c0d3ce2d6b9af54cfb26684bb95a1e"
+  version "0.3.1"
+  sha256 arm:          "29e767a163d4875a5096f6df99bd2868b46cdbe7aebd42a7982b79aac27ce4db",
+         intel:        "8153aaef4f8b6811033305cd06c86b3332d1ebcb74d987bcbf5aa821be40cef6",
+         arm64_linux:  "5edbbc12063b531f0aeeb1563f98e9b1da25884f5047e60e5a5661f63387e4c2",
+         x86_64_linux: "1afb5acc8d96b0497575b71b66516711a5747f39a4c930c29e283d1a03182317"
 
   url "https://dl.obsigio.com/obsigio/#{version}/obsigio-#{version}-#{os}-#{arch}.tar.gz"
   name "obsigio"
