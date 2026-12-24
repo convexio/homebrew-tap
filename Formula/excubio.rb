@@ -1,27 +1,27 @@
 class Excubio < Formula
   desc "CLI for the Excubio deterministic event correlation and on-call control plane"
   homepage "https://www.excubio.com"
-  version "0.1.4"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://dl.excubio.com/excubio/0.1.4/excubio-0.1.4-darwin-arm64.tar.gz"
-      sha256 "b2dcde07f635661a756060ab7c82e893481df03b844c3134d09881cdc6e05700"
+      url "https://dl.excubio.com/excubio/0.2.0/excubio-0.2.0-darwin-arm64.tar.gz"
+      sha256 "e53f4114925b8e6bed7b370e6ccd1c5486eb5e25585250557cc1e99804579a40"
     end
     on_intel do
-      url "https://dl.excubio.com/excubio/0.1.4/excubio-0.1.4-darwin-amd64.tar.gz"
-      sha256 "3e67265f08794a610292a15bbb7b2473f0be68c44289759d51601fd1a1c69d65"
+      url "https://dl.excubio.com/excubio/0.2.0/excubio-0.2.0-darwin-amd64.tar.gz"
+      sha256 "566ef844190f47544cec13bbb942900c5c88944fd31b2423495021323ef4ad96"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.excubio.com/excubio/0.1.4/excubio-0.1.4-linux-arm64.tar.gz"
-      sha256 "3caf48cb83c8befa61c2e699b64a9b6879f3b2ae6f76c838d5617faf40f1082f"
+      url "https://dl.excubio.com/excubio/0.2.0/excubio-0.2.0-linux-arm64.tar.gz"
+      sha256 "031f97f7031b303e2357864df6b8e32d4c7463826196c9fa3d550e3fd73a7aec"
     end
     on_intel do
-      url "https://dl.excubio.com/excubio/0.1.4/excubio-0.1.4-linux-amd64.tar.gz"
-      sha256 "14d6a201ae029dbae0b8dbe73ba5393f4f1dfb8825c09d2e68fbd4a6340eb1db"
+      url "https://dl.excubio.com/excubio/0.2.0/excubio-0.2.0-linux-amd64.tar.gz"
+      sha256 "2d3edd6d0628cd2de8b5b44471523ece726fcf42bb045662f9e8b885d851ba7d"
     end
   end
 

@@ -2,11 +2,11 @@ cask "excubio" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.1.4"
-  sha256 arm:          "b2dcde07f635661a756060ab7c82e893481df03b844c3134d09881cdc6e05700",
-         intel:        "3e67265f08794a610292a15bbb7b2473f0be68c44289759d51601fd1a1c69d65",
-         arm64_linux:  "3caf48cb83c8befa61c2e699b64a9b6879f3b2ae6f76c838d5617faf40f1082f",
-         x86_64_linux: "14d6a201ae029dbae0b8dbe73ba5393f4f1dfb8825c09d2e68fbd4a6340eb1db"
+  version "0.2.0"
+  sha256 arm:          "e53f4114925b8e6bed7b370e6ccd1c5486eb5e25585250557cc1e99804579a40",
+         intel:        "566ef844190f47544cec13bbb942900c5c88944fd31b2423495021323ef4ad96",
+         arm64_linux:  "031f97f7031b303e2357864df6b8e32d4c7463826196c9fa3d550e3fd73a7aec",
+         x86_64_linux: "2d3edd6d0628cd2de8b5b44471523ece726fcf42bb045662f9e8b885d851ba7d"
 
   url "https://dl.excubio.com/excubio/#{version}/excubio-#{version}-#{os}-#{arch}.tar.gz"
   name "excubio"
