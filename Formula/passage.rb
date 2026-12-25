@@ -1,30 +1,30 @@
 class Passage < Formula
   desc "Native age-backed password manager with post-quantum remote transfer and QR device pairing"
   homepage "https://github.com/convexio/passage"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   conflicts_with "passage", because: "both install a `passage` binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/convexio/passage/releases/download/cli-v0.3.0/passage-0.3.0-aarch64-apple-darwin.tar.xz"
-      sha256 "5d378f8e03934000d06d008d2be5097f725a70dec1f19dfe034eff3c84abaf77"
+      url "https://github.com/convexio/passage/releases/download/cli-v0.3.1/passage-0.3.1-aarch64-apple-darwin.tar.xz"
+      sha256 "8d90005a6ea6ee45e93428dcd5f234566b2c4fd01ac8063b9678c5b6a900e188"
     end
     on_intel do
-      url "https://github.com/convexio/passage/releases/download/cli-v0.3.0/passage-0.3.0-x86_64-apple-darwin.tar.xz"
-      sha256 "346351eeea1d38142c1cdb80db67fc3e3ff44251c236e6b922646811c76e5a65"
+      url "https://github.com/convexio/passage/releases/download/cli-v0.3.1/passage-0.3.1-x86_64-apple-darwin.tar.xz"
+      sha256 "c15ef8a23c75fbc4ca0b9942909f7fc0137abf93310ee5e15b622506a405e42b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/convexio/passage/releases/download/cli-v0.3.0/passage-0.3.0-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "258fc75acc40763781193f85242c51bf57431b2a29d876d1ddee4a70d7473c53"
+      url "https://github.com/convexio/passage/releases/download/cli-v0.3.1/passage-0.3.1-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "7dad40ef834ec20fc15a49a8d11e332306aa37e6489f7cb0ebe8c8e4143c30d8"
     end
     on_intel do
-      url "https://github.com/convexio/passage/releases/download/cli-v0.3.0/passage-0.3.0-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "93ffdaef2d43b5210feb59f7342004cd96be975b1ed587b78ebf095bbc39ac5a"
+      url "https://github.com/convexio/passage/releases/download/cli-v0.3.1/passage-0.3.1-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "ba618d7adee50a921b93c0a8d0fa3fac6aef50dc389b20293f4af4890b8b1d08"
     end
   end
 
