@@ -2,11 +2,11 @@ cask "seriesgate" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.6.0"
-  sha256 arm:          "bb4f4b9f651a23689db58371bff9bb5e44007d438e051722a6da5ba6b1395e17",
-         intel:        "02cf01fee80188e452cedcdf7197c9652915792f80317010d764158cb6e1a5d4",
-         arm64_linux:  "fa5a3b9e894f239cb12053f81f72eba84fca9a8977363ad49ef228522d590bb0",
-         x86_64_linux: "9cf4c5d727976474a5e5bc9a6a7ef9d9860750784a441cac072d52cee4012b84"
+  version "0.7.0"
+  sha256 arm:          "6cad3354c0e9285d1afc06d6997fa9edf8b6ac1aa7449c1f40945ca32b292f94",
+         intel:        "543f30320be0c4802e3fec11df70389d619671287ab40dbb45ed3b390a4b90ba",
+         arm64_linux:  "af60d161179418ed5a6a98d1c99956ea98c772a13009bf79a61f2cdffcc5ef26",
+         x86_64_linux: "213f65b42753e8cd6ef2723a67383911d9a1186b0e9dbb841761e5227d7ee355"
 
   url "https://github.com/convexio/seriesgate/releases/download/v#{version}/seriesgate-#{version}-#{os}-#{arch}.tar.gz"
   name "seriesgate"
