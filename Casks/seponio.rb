@@ -2,11 +2,11 @@ cask "seponio" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.7.0"
-  sha256 arm:          "0d4f768d80a6dd2fc3f28ff5a8130338c3474d7a50c9a9497b14280efe333fb9",
-         intel:        "af2d96a1923655d4ebcb3d733a4f61d95298823ce4f30ea60b0940b1e1e403cb",
-         arm64_linux:  "f294bf17450963e2d5738bf5ad59e7a219f365e7651bf80e30cd72fd7479defb",
-         x86_64_linux: "09b74b8f5f42b7b0d30c34319c8cbeb4f8daf098a099d4fa371a771f25cff919"
+  version "0.8.0"
+  sha256 arm:          "3a98906961dc4444babd5a9b3763069c08d126b5b311bbd5cbcfd36b713f126d",
+         intel:        "df782daa120cab50e4ef87227525cfc9c908d94efb2b083f1183b20569550b01",
+         arm64_linux:  "081fdffaa3a050bf36c673534e678ff33ae599fd3fa3ce93841c830283c5a691",
+         x86_64_linux: "3554a3acb904bce23e49249643629aeec51185842e64ef74e44215721659f3e8"
 
   url "https://dl.seponio.com/seponio/#{version}/seponio-#{version}-#{os}-#{arch}.tar.gz"
   name "seponio"
