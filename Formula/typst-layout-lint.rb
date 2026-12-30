@@ -7,11 +7,11 @@ class TypstLayoutLint < Formula
   on_macos do
     on_arm do
       url "https://github.com/convexio/typst-layout-lint/releases/download/v0.1.0/typst-layout-lint-0.1.0-darwin-arm64.tar.gz"
-      sha256 "6047a1a0a36952601cbae7914d201501f71cddc6ec7e19d12dedf4acd2c51faf"
+      sha256 "557460b9b7d058c3800bd27577e5c6e8325495d252cc2a0e9646f252e5a7af13"
     end
     on_intel do
       url "https://github.com/convexio/typst-layout-lint/releases/download/v0.1.0/typst-layout-lint-0.1.0-darwin-amd64.tar.gz"
-      sha256 "7aae70d0447dd76f8fe97403c39fd06709d0115d22237c3171de9cfea666c6a0"
+      sha256 "682212a6682af32c7d77655cdd8523d9f22fce90e346750649f008fe90dacc23"
     end
   end
 
