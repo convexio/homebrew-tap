@@ -1,28 +1,28 @@
 class TypstLayoutLint < Formula
   desc "Post-layout static/geometric linter for Typst PagedDocument frames"
   homepage "https://github.com/convexio/typst-layout-lint"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.1.0/typst-layout-lint-0.1.0-darwin-arm64.tar.gz"
-      sha256 "557460b9b7d058c3800bd27577e5c6e8325495d252cc2a0e9646f252e5a7af13"
+      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.2.0/typst-layout-lint-0.2.0-darwin-arm64.tar.gz"
+      sha256 "034bf125b698050dda28abfb81c203df3125c79d420f1d48843002d511d753b8"
     end
     on_intel do
-      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.1.0/typst-layout-lint-0.1.0-darwin-amd64.tar.gz"
-      sha256 "682212a6682af32c7d77655cdd8523d9f22fce90e346750649f008fe90dacc23"
+      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.2.0/typst-layout-lint-0.2.0-darwin-amd64.tar.gz"
+      sha256 "89152befe441772699bd24e23eec666cd4379ab11f320374684c30e0e5824090"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.1.0/typst-layout-lint-0.1.0-linux-arm64.tar.gz"
-      sha256 "cef0d943855832667272b788a95eff72e2679960a79cc39c600c1738ff53ec48"
+      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.2.0/typst-layout-lint-0.2.0-linux-arm64.tar.gz"
+      sha256 "b7757a33dd4707eb4330da8b1f91286a9a2cebab1653fd90a7c877f98fa584ec"
     end
     on_intel do
-      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.1.0/typst-layout-lint-0.1.0-linux-amd64.tar.gz"
-      sha256 "a10a1d032d954eef1308c1a2b687da18f27874c8fc7125818876908d027efe0d"
+      url "https://github.com/convexio/typst-layout-lint/releases/download/v0.2.0/typst-layout-lint-0.2.0-linux-amd64.tar.gz"
+      sha256 "aa16f0fc7437d1f00f7fc2b79aed148b64739ee2751298b6b0061d22c9c37276"
     end
   end
 
